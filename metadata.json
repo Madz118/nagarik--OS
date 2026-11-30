@@ -1,0 +1,6 @@
+{
+  "name": "NAGARIK OS — Civic Intelligence & Resolution Orchestration Platform",
+  "description": "Turning fragmented civic signals into intelligent city action with incident fusion, explainable risk intelligence, resolution orchestration, civic memory, and citizen voice verification.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
